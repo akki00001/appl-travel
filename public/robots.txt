@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://appltravel.com/sitemap.xml
